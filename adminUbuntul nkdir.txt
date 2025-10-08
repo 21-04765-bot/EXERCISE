@@ -1,0 +1,117 @@
+vboxuser@Ubuntul:~$ nkdir employee
+Command 'nkdir' not found, did you mean:
+  command 'nxdir' from deb nexus-tools (4.4.3-6)
+  command 'mkdir' from deb coreutils (9.4-3ubuntu6.1)
+Try: sudo apt install <deb name>
+vboxuser@Ubuntul:~$ mkdir employee
+vboxuser@Ubuntul:~$ cd employee
+vboxuser@Ubuntul:~/employee$ sudo adduser admin1
+[sudo] password for vboxuser: 
+info: Adding user `admin1' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `admin1' (1017) ...
+info: Adding new user `admin1' (1017) with group `admin1 (1017)' ...
+info: Creating home directory `/home/admin1' ...
+info: Copying files from `/etc/skel' ...
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for admin1
+Enter the new value, or press ENTER for the default
+	Full Name []: admin1
+	Room Number []: a
+	Work Phone []: na
+	Home Phone []: na
+	Other []: na
+Is the information correct? [Y/n] Y
+info: Adding new user `admin1' to supplemental / extra groups `users' ...
+info: Adding user `admin1' to group `users' ...
+vboxuser@Ubuntul:~/employee$ sudo adduser staff1
+fatal: The user `staff1' already exists.
+vboxuser@Ubuntul:~/employee$ sudo adduser staf1
+info: Adding user `staf1' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `staf1' (1018) ...
+info: Adding new user `staf1' (1018) with group `staf1 (1018)' ...
+info: Creating home directory `/home/staf1' ...
+info: Copying files from `/etc/skel' ...
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for staf1
+Enter the new value, or press ENTER for the default
+	Full Name []: staf1
+	Room Number []: s
+	Work Phone []: na
+	Home Phone []: na
+	Other []: na
+Is the information correct? [Y/n] Y
+info: Adding new user `staf1' to supplemental / extra groups `users' ...
+info: Adding user `staf1' to group `users' ...
+vboxuser@Ubuntul:~/employee$ sudo adduser staf2
+info: Adding user `staf2' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `staf2' (1019) ...
+info: Adding new user `staf2' (1019) with group `staf2 (1019)' ...
+info: Creating home directory `/home/staf2' ...
+info: Copying files from `/etc/skel' ...
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for staf2
+Enter the new value, or press ENTER for the default
+	Full Name []: staf2
+	Room Number []: s
+	Work Phone []: na
+	Home Phone []: na
+	Other []: na
+Is the information correct? [Y/n] Y
+info: Adding new user `staf2' to supplemental / extra groups `users' ...
+info: Adding user `staf2' to group `users' ...
+vboxuser@Ubuntul:~/employee$ sudo adduser staf3
+info: Adding user `staf3' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `staf3' (1020) ...
+info: Adding new user `staf3' (1020) with group `staf3 (1020)' ...
+info: Creating home directory `/home/staf3' ...
+info: Copying files from `/etc/skel' ...
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for staf3
+Enter the new value, or press ENTER for the default
+	Full Name []: staf3
+	Room Number []: s
+	Work Phone []: na
+	Home Phone []: na
+	Other []: na
+Is the information correct? [Y/n] Y
+info: Adding new user `staf3' to supplemental / extra groups `users' ...
+info: Adding user `staf3' to group `users' ...
+vboxuser@Ubuntul:~/employee$ sudo apt update
+Hit:1 http://ph.archive.ubuntu.com/ubuntu noble InRelease
+Hit:2 http://ph.archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:3 http://ph.archive.ubuntu.com/ubuntu noble-backports InRelease          
+Hit:4 http://security.ubuntu.com/ubuntu noble-security InRelease             
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+1 package can be upgraded. Run 'apt list --upgradable' to see it.
+vboxuser@Ubuntul:~/employee$ mkdir backup
+vboxuser@Ubuntul:~/employee$ cd backup
+vboxuser@Ubuntul:~/employee/backup$ df -h system_log.txt
+df: system_log.txt: No such file or directory
+vboxuser@Ubuntul:~/employee/backup$ df -h > system_log.txt
+vboxuser@Ubuntul:~/employee/backup$ sudo usermod -aG sudo admin
+vboxuser@Ubuntul:~/employee/backup$ su - admin1
+Password: 
+admin1@Ubuntul:~$ mkdir backup
+admin1@Ubuntul:~$ cd backup
+admin1@Ubuntul:~/backup$ ls
+admin1@Ubuntul:~/backup$ df -h > system_log.txt
+admin1@Ubuntul:~/backup$ free -m >> system_log.txt
+admin1@Ubuntul:~/backup$ top -n 1 >> system_log.txt
+admin1@Ubuntul:~/backup$ ^C
+admin1@Ubuntul:~/backup$ ^C
+
+
